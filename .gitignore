@@ -1,0 +1,11 @@
+# Python 和 numba 的缓存（numba 的 cache=True 会在 __pycache__ 里写 .nbi / .nbc）
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+
+# 出帧、预览、4K 帧、配乐：都放在各自的 输出/ 里，不进 git
+输出/
+*.tmp.png
+
+.DS_Store
